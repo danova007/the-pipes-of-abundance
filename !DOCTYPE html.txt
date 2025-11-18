@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>התקנת דודי שמש – מומחים לדודים</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>התקנת דודי שמש</h1>
+        <p>שירותי תיקון והתקנה ע"י מומחים – 24/7</p>
+        <a href="#contact" class="btn">לקבלת הצעת מחיר</a>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#services">שירותים</a></li>
+        <li><a href="#about">אודות</a></li>
+        <li><a href="#reviews">חוות דעת</a></li>
+        <li><a href="#contact">צור קשר</a></li>
+    </ul>
+</nav>
+
+<section id="services" class="section">
+    <h2>השירותים שלנו</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>התקנת דודי שמש</h3>
+            <p>התקנה מקצועית של כל סוגי הדודים – כולל קולטים איכותיים וציוד תקני.</p>
+        </div>
+
+        <div class="card">
+            <h3>תיקון דודי שמש</h3>
+            <p>איתור תקלות מהיר ופתרון מלא – נזילות, קולטים, גוף חימום, תרמוסטט ועוד.</p>
+        </div>
+
+        <div class="card">
+            <h3>תחזוקה וניקוי קולטים</h3>
+            <p>ניקוי אבנית, החלפת מערכות וצנרת ושיפור תפוקת החום.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="about" class="section dark">
+    <h2>מי אנחנו?</h2>
+    <p>
+        צוות מקצועי עם 15 שנות ניסיון בהתקנת דודי שמש וחשמל.  
+        שירות אמין, מהיר ומגובה אחריות מלאה על כל עבודה.
+    </p>
+</section>
+
+<section id="reviews" class="section">
+    <h2>חוות דעת לקוחות</h2>
+    <div class="review">
+        ⭐⭐⭐⭐⭐  
+        <p>"שירות מהיר, מחיר מצוין והתקנה מקצועית ביותר!" – רוני</p>
+    </div>
+    <div class="review">
+        ⭐⭐⭐⭐⭐  
+        <p>"הגיעו תוך שעה וסידרו תקלה שהטריפה אותי ימים. ממליץ!" – אילן</p>
+    </div>
+</section>
+
+<section id="contact" class="section dark">
+    <h2>צור קשר</h2>
+    <form>
+        <input type="text" placeholder="שם מלא" required>
+        <input type="tel" placeholder="טלפון" required>
+        <textarea placeholder="תיאור קצר של התקלה/בקשה"></textarea>
+        <button type="submit">שלח</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 כל הזכויות שמורות – התקנת דודי שמש</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
